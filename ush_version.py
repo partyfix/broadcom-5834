@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Vraag de USH-firmwareversie op bij een Broadcom 0a5c:5834 (BCM5880, Dell ControlVault).
 
 Stuurt precies een opdracht: CV_CMD_USH_VERSIONS (0x39), zonder sessie en zonder

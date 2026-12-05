@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Gedeelde code voor het ControlVault-protocol (CV 2.0) van de Broadcom 0a5c:5834.
 
 Zie PROTOCOL.md voor het pakketformaat en de tests.

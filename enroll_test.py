@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Testinschrijving van één vinger op de Broadcom 0a5c:5834, met opruimen na afloop.
 
 LET OP: met --send SCHRIJFT dit script een sjabloon naar de chip (COMMIT_ENROLLMENT) en

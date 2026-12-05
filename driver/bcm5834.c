@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LGPL-2.1-or-later */
 /*
  * libfprint TOD driver for the Broadcom 0a5c:5834 ("5880" ControlVault) fingerprint reader,
  * as found in the Dell Latitude 7390.

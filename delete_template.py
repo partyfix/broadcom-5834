@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Verwijder één vingerafdruksjabloon van de Broadcom 0a5c:5834 (opruimen na een test).
 
 Volgorde: OPEN, ENUMERATE (type 7), DELETE_OBJECT (0x0a) alleen als de opgegeven handle in de

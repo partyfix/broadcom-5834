@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Test of de 5834 een vingerafdrukscan wil starten in een onbeveiligde sessie.
 
 Volgorde (niets dat iets opslaat of wist):

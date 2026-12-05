@@ -29,6 +29,10 @@ Known limits:
 
 See the limits in `driver/README.md` and the open points at the end of `PROTOCOL.md`.
 
+## Licence
+
+LGPL-2.1-or-later, the same as libfprint. See [`LICENSE`](LICENSE).
+
 ## Disclaimer
 
 Not affiliated with or endorsed by Broadcom or Dell. Use at your own risk: the scripts and the

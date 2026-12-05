@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Meet hoe vaak de 5834 de goede vinger herkent (en een andere afwijst).
 
 LET OP: met --send SCHRIJFT dit script tijdelijk een sjabloon naar de chip en verwijdert het

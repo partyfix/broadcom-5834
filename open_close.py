@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Open een onbeveiligde CV-sessie op de Broadcom 0a5c:5834 en sluit hem meteen weer.
 
 Stuurt hooguit twee opdrachten:

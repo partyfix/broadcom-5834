@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Test de bcm5834-plugin via libfprint zelf (zoals fprintd hem zou gebruiken), zonder installatie.
 
 Laadt de plugin uit driver/build via FP_TOD_DRIVERS_DIR. fprintd hoeft niet te draaien en er

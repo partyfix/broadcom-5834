@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Herkentest op de Broadcom 0a5c:5834: inschrijven, herkennen met dat sjabloon, opruimen.
 
 LET OP: met --send SCHRIJFT dit script tijdelijk een sjabloon naar de chip en verwijdert het
