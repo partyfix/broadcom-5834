@@ -187,8 +187,9 @@ was back in its starting state (no templates) after each test.
 
 ## Not tested
 
-- Rejection of another finger with a shifted (wider) template. With narrow templates: 3 of 3
-  rejected.
+- Rejection of another finger over many tries. With narrow templates: 3 of 3 rejected in the
+  tests. Against a finger enrolled through fprintd it was rejected in manual `fprintd-verify`
+  tries; the number of tries was not recorded.
 - Suspend during verify.
 - Whether templates enrolled under Windows are visible (different app ID).
 - Other values for the CAPTURE_START and IDENTIFY parameters.

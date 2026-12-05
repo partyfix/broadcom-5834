@@ -70,8 +70,9 @@ driver fprintd cannot delete them. Afterwards `../delete_template.py <handle>` a
 
 ## Known limits / not tested
 
-- Rejecting a different finger is barely tested with a wide (shifted) template. With narrow
-  templates: 3 of 3 correctly rejected.
+- Rejecting a different finger: with narrow templates 3 of 3 correctly rejected in the tests.
+  Against a finger enrolled through fprintd it was rejected in manual `fprintd-verify` tries;
+  the number of tries was not recorded.
 - Suspend during a verify: not tested. The driver has no suspend/resume handling.
 - Not tested whether templates enrolled under Windows are visible (different app ID).
 - libfprint stops after about 3 minutes of continuous use ("Device disabled to prevent

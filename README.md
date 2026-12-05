@@ -5,7 +5,8 @@ as found in the Dell Latitude 7390. With it, fprintd can enroll and verify finge
 works for login and `sudo`.
 
 Tested on one Latitude 7390 with Ubuntu 26.04.1, fprintd 1.94.5 and `libfprint-2-tod1`
-1.95.1+tod1. Enroll and verify work through fprintd.
+1.95.1+tod1. Enroll and verify work through fprintd, login through PAM works, and a
+different finger is rejected by `fprintd-verify`.
 
 ## Contents
 
@@ -23,7 +24,8 @@ Tested on one Latitude 7390 with Ubuntu 26.04.1, fprintd 1.94.5 and `libfprint-2
 
 Known limits:
 
-- Rejection of a different finger is barely tested with a shifted enrollment.
+- Rejection of a different finger was checked by hand with `fprintd-verify`, not measured over
+  many tries.
 - Suspend during verify is not handled.
 - Not tested whether templates enrolled under Windows are visible to this driver.
 
