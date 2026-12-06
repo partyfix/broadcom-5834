@@ -503,11 +503,25 @@ action_fail (FpiDeviceBcm5834 *self, GError *error)
       break;
 
     case FPI_DEVICE_ACTION_VERIFY:
-      fpi_device_verify_complete (dev, error);
+      /* libfprint rejects a retry error in *_complete: it must go through *_report and the
+       * action then completes without an error. */
+      if (error != NULL && error->domain == FP_DEVICE_RETRY)
+        {
+          fpi_device_verify_report (dev, FPI_MATCH_ERROR, NULL, error);
+          fpi_device_verify_complete (dev, NULL);
+        }
+      else
+        fpi_device_verify_complete (dev, error);
       break;
 
     case FPI_DEVICE_ACTION_IDENTIFY:
-      fpi_device_identify_complete (dev, error);
+      if (error != NULL && error->domain == FP_DEVICE_RETRY)
+        {
+          fpi_device_identify_report (dev, NULL, NULL, error);
+          fpi_device_identify_complete (dev, NULL);
+        }
+      else
+        fpi_device_identify_complete (dev, error);
       break;
 
     default:
