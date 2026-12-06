@@ -2,3 +2,4 @@ driver/build/
 __pycache__/
 *.pyc
 NOTES.md
+driver/*.so.bak-*
